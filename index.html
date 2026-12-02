@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Buddy — Privacy Policy</title>
+<style>
+  body { font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; color: #1b1b1f; background: #fff; }
+  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 28px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; } td, th { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+  .note { background: #f3f0ff; border-left: 4px solid #6d4aff; padding: 10px 14px; border-radius: 8px; }
+  @media (prefers-color-scheme: dark) { body { background: #111318; color: #e6e1e9; } td, th { border-color: #333; } .note { background: #241d45; } }
+</style>
+</head>
+<body>
+<h1>Screen Buddy — Privacy Policy</h1>
+<p><b>Effective date:</b> December 1, 2026 · <b>Developer:</b> FreddyRod · <b>Contact:</b> <a href="mailto:freddyrod64@gmail.com">freddyrod64@gmail.com</a></p>
+<p>App: Screen Buddy (Android package <code>com.screenbuddykids.app</code>)</p>
+
+<p class="note">Screen Buddy is a <b>wellness</b> app that helps families build healthy screen habits: it suggests breaks and runs a short,
+playful tiredness check. It is <b>not a medical device</b> and does not diagnose, treat, cure or prevent any disease or condition.</p>
+
+<h2>Who the app is for</h2>
+<p>Screen Buddy is installed, set up and controlled by a parent or guardian on their child's Android device. The parent creates a PIN,
+grants the permissions and chooses the settings. A parent may also install the app on their own phone to receive alerts.</p>
+
+<h2>What the app uses, and where it stays</h2>
+<table>
+  <tr><th>Information</th><th>Why</th><th>Where it goes</th></tr>
+  <tr><td>Device-use statistics (screen on/off times, which apps were in the foreground and for how long), via Android's Usage Access</td>
+      <td>To count daily and continuous use and decide when to suggest a check or a break</td>
+      <td>Read and kept <b>only on the child's device</b></td></tr>
+  <tr><td>Front-camera images during a check or a face check</td>
+      <td>To check that a real face is looking at the screen and to estimate tiredness and eye-strain signs: blinks and blink length,
+          eyes closed, eyelid opening, squinting, yawns, head position, distance to the screen, and whether a hand is rubbing the eyes</td>
+      <td>Analysed <b>on the device, in memory, frame by frame, then discarded</b>. Never recorded, saved or uploaded. The camera is only
+          used while the check screen is open and visible to the child, with a live preview. Pupil size and eye redness are not measured.</td></tr>
+  <tr><td>Check results (the answer to "Do your eyes or head feel tired or sore?", reaction times from the stars game, tiredness and eye-strain numbers)</td>
+      <td>To show the result, suggest a break, and show the history to the parent</td>
+      <td>Stored only on the child's device</td></tr>
+  <tr><td>Stars, badges and the daily streak</td><td>A small reward game for finishing checks and breaks</td><td>Stored only on the child's device</td></tr>
+  <tr><td>A personal eye baseline (the child's usual blink rate, blink length and eyelid opening from rested checks)</td>
+      <td>So tiredness is judged against the child, not an average</td><td>Stored only on the child's device</td></tr>
+  <tr><td>Child's first name (optional) and age</td><td>Personal greeting; age-appropriate reference values and suggested limits</td><td>Stored only on the child's device</td></tr>
+  <tr><td>Parent PIN</td><td>To lock the parent settings and unlock the device</td><td>Stored only as a salted hash on the device</td></tr>
+  <tr><td>Parent email address (optional)</td><td>To send the parent one-time unlock codes and important alerts</td><td>Stored on the device; used only to send the emails described below</td></tr>
+</table>
+
+<h2>Optional: alerts to a linked parent device</h2>
+<p>If the parent links a parent device, the two devices exchange short alert events through <a href="https://ntfy.sh">ntfy.sh</a>, a
+third-party notification relay. Each alert contains only a fixed phrase (for example "Time for a screen break.", "Child's device was locked
+after a tiredness check." or "The child's device is waiting for a face check."), a random channel name created during pairing, the alert type
+and a random device code. The child's device also sends a quiet "still running" heartbeat every 2 hours, so the parent can be told if it
+stops reporting. <b>Alerts never contain names, ages, photos, video, scores, app names or usage numbers.</b> The relay operator can see the
+alert phrases, the channel name, the time and the devices' IP addresses, and keeps messages for a short time (see the ntfy.sh privacy policy).
+Linking is off until a parent turns it on and can be removed at any time.</p>
+
+<h2>Optional: emails to the parent</h2>
+<p>If the parent enters an email address, Screen Buddy emails that address through ntfy.sh's e-mail feature when needed: a one-time unlock
+code when the device is locked (tiredness lock, face-check lock, or someone trying to turn off the app's protection), and a notice if the
+camera or Usage Access is turned off for the app. ntfy.sh (and the e-mail provider it uses) receives the parent's email address and the
+message text — nothing about the child. The device stores only a salted hash of each code.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><b>Usage Access</b>: to count device use (see above).</li>
+  <li><b>Camera</b>: for the visible face and eye check only.</li>
+  <li><b>Notifications</b>: break and check reminders, and parent alerts.</li>
+  <li><b>Device administrator</b>: to lock the screen during a lock and to ask for a parent's approval before the app can be turned off or removed. The parent turns this on and can turn it off from the parent area.</li>
+  <li><b>Display over other apps</b>: to bring the lock screen back if the child leaves it.</li>
+  <li><b>Internet</b>: only for the optional alerts and emails above.</li>
+</ul>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No accounts, no advertising, no analytics or tracking SDKs, no in-app purchases, no selling or sharing of data.</li>
+  <li>No background or hidden camera use; no audio recording; no location; no contacts, messages or browsing history.</li>
+  <li>The developer does not run a server and receives none of this information.</li>
+</ul>
+
+<h2>Third-party components</h2>
+<p>The face and hand analysis uses Google's MediaPipe Face Landmarker and Hand Landmarker, which run on the device. QR-code scanning for
+pairing uses the Google Play services code scanner, which runs on the device and returns only the scanned text to the app.</p>
+
+<h2>Children's privacy</h2>
+<p>The app is intended to be installed and configured by a parent or guardian, who gives consent during setup. Because the information listed
+above stays on the device (and alerts contain no personal information), the developer does not collect personal information from children.
+Parents can review the history in the PIN-protected parent area, delete it there ("Delete history"), or erase everything with "Delete all data
+and reset" or by uninstalling the app.</p>
+
+<h2>Security</h2>
+<p>Data is stored in the app's private storage on the device, which other apps cannot read. Alerts and emails are sent over HTTPS.</p>
+
+<h2>Changes and contact</h2>
+<p>We will update this page if the app's data practices change. Questions or requests: <a href="mailto:freddyrod64@gmail.com">freddyrod64@gmail.com</a>.</p>
+</body>
+</html>
